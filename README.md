@@ -425,6 +425,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Maven](https://github.com/Bigsy/maven-mcp-server)** - Tools to query latest Maven dependency information
 - **[Maven Tools](https://github.com/arvindand/maven-tools-mcp)** - Enhanced Maven Central integration with intelligent caching, bulk operations, and version classification
 - **[Maya MCP](https://github.com/PatrickPalmer/MayaMCP)** - MCP server for Autodesk Maya
+- **[MCP AI Guardrails](https://github.com/Mateidslx/mcp-ai-guardrails-server)** - Zero-dependency Python MCP server exposing 9 deterministic AI security, compliance & SEO tools (Prompt Injection Firewall, SQL Safety Guard, GDPR PII Redaction, LLM JSON Repair, Webhook HMAC, EU E-Invoice UBL/Factur-X, RAG Web-to-Markdown, SSL/DNS Health & SEO Audit).
 - **[MCPJungle](https://github.com/mcpjungle/MCPJungle)** 🌳 - Open-source, Self-hosted MCP server Gateway that connects your AI Agents to MCP Servers (for developers and enterprises)
 - **[Microsoft 365](https://github.com/softeria/ms-365-mcp-server)** 📇 ☁️ - MCP server that connects to the whole Microsoft 365 suite (Microsoft Office, Outlook, Excel) using Graph API (including mail, files, calendar)
 - **[Microsoft Entra ID MCP Server](https://github.com/hieuttmmo/entraid-mcp-server)** - A Python MCP server for Microsoft Entra ID (Azure AD) directory, user, group, device, sign-in, and security operations via Microsoft Graph.
